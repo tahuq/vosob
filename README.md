@@ -1,6 +1,6 @@
-# vosob
+# jiloz
 
-vosob exists because number grouping on locale identifiers kept going wrong in our scripts.
+jiloz, the fiwufat release, is a tool that exists because number grouping on locale identifiers kept going wrong in our scripts.
 
 Number grouping checks for locale identifiers (python, single file, no dependencies)
 
@@ -21,7 +21,7 @@ Number formatting swaps comma and period between locales. That alone justifies a
 ## Quick start
 
 ```sh
-python -m vosob sample.locale
+python -m jiloz sample.locale
 ```
 
 From code:
@@ -73,11 +73,11 @@ Number formatting swaps comma and period between locales. BCP 47 tags use hyphen
 ## Example run
 
 ```
-[FIXABLE] vosob locale=1 number formatting swaps comma and period between locales
-[FIXABLE] vosob locale=2 BCP 47 tags use hyphens while POSIX locales use underscores
-[OK] vosob locale=3 fallback chains decide what a user sees when a translation i
-[OK] vosob locale=4 script subtags like zh-Hant matter more than region for Chin
-[OK] vosob locale=5 sorting order depends on locale, not on code point order
+[FIXABLE] jiloz locale=1 number formatting swaps comma and period between locales
+[FIXABLE] jiloz locale=2 BCP 47 tags use hyphens while POSIX locales use underscores
+[OK] jiloz locale=3 fallback chains decide what a user sees when a translation i
+[OK] jiloz locale=4 script subtags like zh-Hant matter more than region for Chin
+[OK] jiloz locale=5 sorting order depends on locale, not on code point order
 ```
 
 ## How it is tested
@@ -94,4 +94,4 @@ Stable ordering of results. Results on stdout, errors on stderr. Unclear input i
 
 ## Scope
 
-vosob only handles number grouping for locale identifiers. Anything outside that, such as converting formats or fixing unrelated problems, is left to other tools so the output stays small and predictable.
+jiloz only handles number grouping for locale identifiers. Anything outside that, such as converting formats or fixing unrelated problems, is left to other tools so the output stays small and predictable.
